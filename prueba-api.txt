@@ -1,0 +1,8 @@
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+EXPLICACIÓN --> Envíamos un JSON usando el método POST mediante ThunderClient al sistema, este convierte información en una cadena
+de texto de JSON y da respuesta al cliente de HTTP.

@@ -1,0 +1,8 @@
+Respuesta // Recibir reportes ciudadanos de forma estructurada permite a las plataformas procesar,
+analizar y geolocalizar la información automáticamente. Esto optimiza los tiempos de 
+respuesta del gobierno , facilita la toma de decisiones basada en datos y mejora la 
+transparencia institucional.
+
+Permite además identificar patrones, puntos críticos y riesgos antes de que se conviertas en crisis. 
+Ayuda a tener una trazabilidad y una oportuna rendición de cuentas, pues al estar estandarizado puede 
+generar reportes automáticos; Siendo también una forma óptima de evaluar el desempeño de los gobernantes.

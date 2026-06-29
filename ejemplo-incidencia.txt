@@ -1,0 +1,14 @@
+JSON enviado:
+
+{
+  "tipo": "Mal estado del parque público",
+  "descripcion": "La comunidad reporta el estado de abandono, desgaste y mal estado del parque, siendo peligroso para los
+  menores usarlo"
+}
+
+Respuesta servidor "http://localhost:3000/incidencia"
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Mal estado del parque público",
+  "descripcion": "La comunidad reporta el estado de abandono, desgaste y mal estado del parque, siendo peligroso para los menores usarlo"
+}
